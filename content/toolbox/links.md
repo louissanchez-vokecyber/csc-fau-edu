@@ -50,6 +50,7 @@ target you do not own or have written permission to touch.
 - **[MITRE CVE](https://cve.org)** — the canonical record for any vulnerability. Start here, not a random blog.
 - **[NVD](https://nvd.nist.gov)** — CVEs with severity scoring layered on top. Use once you've found the CVE and need to know how bad it is.
 - **[Exploit-DB](https://www.exploit-db.com)** — a searchable public exploit archive, mirrored locally by the `searchsploit` CLI tool.
+- **[WebSocket Security Testing Guide](https://vokecyber.com/resources/websocket-security-testing-guide/)** — how to test a WebSocket endpoint for cross-site hijacking, injection and broken access control, with working code. Reach for it when an app keeps a live connection open.
 
 ## Tooling — Recon & Web
 
